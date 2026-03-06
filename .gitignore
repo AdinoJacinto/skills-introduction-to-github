@@ -35,3 +35,21 @@
 .Trashes
 ehthumbs.db
 Thumbs.db
+
+# Environment / secrets #
+##########################
+.env
+*.env
+
+# Python #
+##########
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Jupyter #
+###########
+.ipynb_checkpoints/
